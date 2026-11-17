@@ -1,3 +1,8 @@
+import org.w3c.dom.ls.LSOutput;
+import java.awt.*;
+import java.util.*;
+import java.awt.event.*;
+import javax.swing.*;
 import java.util.*;
 import java.io.*;
 
@@ -27,7 +32,7 @@ public class Maze {
         }
 
     }
-
+    System.out.println("hg");
     public void recur(int r, int c, int control){
         if (c >= maze[0].length){
             return;
